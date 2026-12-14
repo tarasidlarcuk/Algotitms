@@ -1,0 +1,11 @@
+                                                            QUERY PLAN                                                            
+----------------------------------------------------------------------------------------------------------------------------------
+ Bitmap Heap Scan on songs_idx  (cost=18.21..831.88 rows=217 width=38) (actual time=0.084..0.490 rows=278 loops=1)
+   Recheck Cond: (to_tsvector('simple'::regconfig, genres) @@ '''tag4642'''::tsquery)
+   Heap Blocks: exact=272
+   ->  Bitmap Index Scan on songs_idx_genres_gin  (cost=0.00..18.16 rows=217 width=0) (actual time=0.053..0.054 rows=278 loops=1)
+         Index Cond: (to_tsvector('simple'::regconfig, genres) @@ '''tag4642'''::tsquery)
+ Planning Time: 0.463 ms
+ Execution Time: 0.530 ms
+(7 rows)
+
