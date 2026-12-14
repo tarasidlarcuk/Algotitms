@@ -1,0 +1,106 @@
+записи
+номер ключ     текст
+1     avb      table water tiger music smile
+2     kfaf     water apple bread house river
+3     tbyla    smile cloud dream music river
+4     xxz      table plant light apple water
+5     xxysv    apple green table water
+6     swxba    green dream music apple river
+7     tfblpofg cloud music light dream water apple
+8     ilociif  table smile plant
+9     pym      bread cloud light plant
+10    yskvwra  house stone table plant green
+11    qevwv    water green house music dream
+12    efghojy  light dream stone
+13    zkmyylki smile water plant
+14    ohmxgp   bread plant river green
+15    tfgvbij  apple water music bread
+16    nkjr     smile music bread tiger light
+17    qytojhza apple river bread
+18    zxmrg    light plant house
+19    gjohpqbf green music bread plant cloud dream
+20    hrgdph   dream apple green stone plant
+21    qijrpuz  smile bread apple table
+22    zlzce    green house river
+23    ihaln    dream light table river tiger
+24    lyvgeoaj tiger table water bread stone
+25    wpcuucbx tiger green bread river light
+
+hash table, m = 32
+комірка ключ     запис  h1  h2
+0       gjohpqbf 19     0   27
+1       ohmxgp   14     8   25
+2       qevwv    11     2   1
+3       tfblpofg 7      3   19
+4       avb      1      4   19
+5       hrgdph   20     28  9
+6       -
+7       nkjr     16     26  13
+8       xxz      4      21  19
+9       -
+10      ilociif  8      10  29
+11      -
+12      zxmrg    18     1   11
+13      tfgvbij  15     27  9
+14      qytojhza 17     21  25
+15      lyvgeoaj 24     26  21
+16      yskvwra  10     16  3
+17      xxysv    5      17  15
+18      -
+19      wpcuucbx 25     8   29
+20      -
+21      tbyla    3      21  11
+22      zlzce    22     7   15
+23      -
+24      -
+25      ihaln    23     5   29
+26      zkmyylki 13     29  29
+27      kfaf     2      27  3
+28      swxba    6      28  3
+29      pym      9      29  21
+30      qijrpuz  21     30  7
+31      efghojy  12     31  21
+
+inverted index
+apple   : 2 4 5 6 7 15 17 20 21
+river   : 2 3 6 14 17 22 23 25
+stone   : 10 12 20 24
+cloud   : 3 7 9 19
+green   : 5 6 10 11 14 19 20 22 25
+light   : 4 7 9 12 16 18 23 25
+house   : 2 10 11 18 22
+music   : 1 3 6 7 11 15 16 19
+table   : 1 4 5 8 10 21 23 24
+water   : 1 2 4 5 7 11 13 15 24
+bread   : 2 9 14 15 16 17 19 21 24 25
+dream   : 3 6 7 11 12 19 20 23
+plant   : 4 8 9 10 13 14 18 19 20
+smile   : 1 3 8 13 16 21
+tiger   : 1 16 23 24 25
+
+завдання А: запис із ключем kfaf
+номер: 2, текст: water apple bread house river
+
+завдання Б: записи зі словом music або tiger
+1   table water tiger music smile
+3   smile cloud dream music river
+6   green dream music apple river
+7   cloud music light dream water apple
+11  water green house music dream
+15  apple water music bread
+16  smile music bread tiger light
+19  green music bread plant cloud dream
+23  dream light table river tiger
+24  tiger table water bread stone
+25  tiger green bread river light
+
+завдання В: записи зі словами music і tiger
+1   table water tiger music smile
+16  smile music bread tiger light
+
+перевірка генератора (1000 чисел, u = x / 16384)
+середнє: 0.5078 (очікується 0.5000)
+дисперсія: 0.0829 (очікується 0.0833)
+інтервали: 99 81 105 104 110 109 90 93 87 122
+хі-квадрат: 13.8600 (критичне 16.919, 9 ступенів свободи)
+генератор проходить перевірку
